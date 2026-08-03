@@ -1,9 +1,9 @@
 import { Router } from 'express';
-import { db } from '../db/schema';
-import { LocalizationEngine } from '../localization/LocalizationEngine';
-import { TicketManager } from '../ticketing/TicketManager';
-import { IngestionEngine } from '../ingestion/IngestionEngine';
-import { FaultSimulator } from '../simulator/FaultSimulator';
+import { db } from '../db/schema.js';
+import { LocalizationEngine } from '../localization/LocalizationEngine.js';
+import { TicketManager } from '../ticketing/TicketManager.js';
+import { IngestionEngine } from '../ingestion/IngestionEngine.js';
+import { FaultSimulator } from '../simulator/FaultSimulator.js';
 import { WebSocketServer, WebSocket } from 'ws';
 
 export function createApiRouter(

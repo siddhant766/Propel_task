@@ -1,11 +1,11 @@
-import { Database } from '../db/schema';
+import { Database } from '../db/schema.js';
 import {
   Pole,
   DistributionTransformer,
   FaultTicket,
   FaultType,
   ScheduledOutage
-} from '../../shared/types';
+} from '../../shared/types.js';
 
 export interface SpatialEdge {
   upstreamPole: Pole | null;

@@ -1,4 +1,4 @@
-import { FaultTicket, DispatchBrief } from '../../shared/types';
+import { FaultTicket, DispatchBrief } from '../../shared/types.js';
 
 export class DispatchBriefAI {
   /**

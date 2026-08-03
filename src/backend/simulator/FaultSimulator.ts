@@ -1,6 +1,6 @@
-import { Database } from '../db/schema';
-import { TelemetryEvent, Pole } from '../../shared/types';
-import { IngestionEngine } from '../ingestion/IngestionEngine';
+import { Database } from '../db/schema.js';
+import { TelemetryEvent, Pole } from '../../shared/types.js';
+import { IngestionEngine } from '../ingestion/IngestionEngine.js';
 
 export class FaultSimulator {
   private activeSimulatedFaults = new Map<string, { type: string; poleIds: string[] }>();

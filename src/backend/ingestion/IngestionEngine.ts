@@ -1,7 +1,7 @@
-import { Database } from '../db/schema';
-import { TelemetryEvent, DeviceState } from '../../shared/types';
-import { LocalizationEngine } from '../localization/LocalizationEngine';
-import { TicketManager } from '../ticketing/TicketManager';
+import { Database } from '../db/schema.js';
+import { TelemetryEvent, DeviceState } from '../../shared/types.js';
+import { LocalizationEngine } from '../localization/LocalizationEngine.js';
+import { TicketManager } from '../ticketing/TicketManager.js';
 
 export class IngestionEngine {
   private eventBuffer: TelemetryEvent[] = [];

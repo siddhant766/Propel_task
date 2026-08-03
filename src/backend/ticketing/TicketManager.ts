@@ -1,6 +1,6 @@
-import { Database } from '../db/schema';
-import { FaultTicket, TicketStatus } from '../../shared/types';
-import { DispatchBriefAI } from '../ai/DispatchBriefAI';
+import { Database } from '../db/schema.js';
+import { FaultTicket, TicketStatus } from '../../shared/types.js';
+import { DispatchBriefAI } from '../ai/DispatchBriefAI.js';
 
 export class TicketManager {
   private aiBriefGenerator = new DispatchBriefAI();

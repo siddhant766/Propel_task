@@ -1,4 +1,4 @@
-import { generateSyntheticNetwork } from './seeder';
+import { generateSyntheticNetwork } from './seeder.js';
 import {
   Substation,
   Feeder,
@@ -8,7 +8,7 @@ import {
   FaultTicket,
   ScheduledOutage,
   DeviceState
-} from '../../shared/types';
+} from '../../shared/types.js';
 
 export class Database {
   public substations: Map<string, Substation> = new Map();

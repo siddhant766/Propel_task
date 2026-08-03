@@ -8,12 +8,12 @@ import { WebSocketServer } from 'ws';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-import { db } from './db/schema';
-import { LocalizationEngine } from './localization/LocalizationEngine';
-import { TicketManager } from './ticketing/TicketManager';
-import { IngestionEngine } from './ingestion/IngestionEngine';
-import { FaultSimulator } from './simulator/FaultSimulator';
-import { createApiRouter } from './api/routes';
+import { db } from './db/schema.js';
+import { LocalizationEngine } from './localization/LocalizationEngine.js';
+import { TicketManager } from './ticketing/TicketManager.js';
+import { IngestionEngine } from './ingestion/IngestionEngine.js';
+import { FaultSimulator } from './simulator/FaultSimulator.js';
+import { createApiRouter } from './api/routes.js';
 
 const app = express();
 const server = http.createServer(app);

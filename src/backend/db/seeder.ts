@@ -1,4 +1,4 @@
-import { Substation, Feeder, DistributionTransformer, Pole, ScheduledOutage } from '../../shared/types';
+import { Substation, Feeder, DistributionTransformer, Pole, ScheduledOutage } from '../../shared/types.js';
 
 // Simple PRNG for reproducible synthetic data generation
 class SeededRandom {
