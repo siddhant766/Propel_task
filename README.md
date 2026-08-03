@@ -10,8 +10,8 @@
 Requires only Docker installed:
 
 ```bash
-git clone https://github.com/your-username/kspdb-outage-system.git
-cd kspdb-outage-system
+git clone https://github.com/siddhant766/Propel_task.git
+cd Propel_task
 docker compose up
 ```
 
@@ -22,7 +22,7 @@ The database is automatically seeded on startup with 4 substations, 12 feeders, 
 
 ## Live Links & Verification
 
-* **Public Live Demo URL:** [https://kspdb-outage-demo.onrender.com](https://kspdb-outage-demo.onrender.com) *(No login, API keys, or signup required)*
+* **Public Live Demo URL:** [https://kspdb-outage-localization.onrender.com/](https://kspdb-outage-localization.onrender.com/) *(No login, API keys, or signup required. Free tier — please allow ~30s for initial cold start)*
 * **5-Minute Video Demonstration:** [https://youtube.com/watch?v=kspdb-demo-placeholder](https://youtube.com/watch?v=kspdb-demo-placeholder)
 
 ---
